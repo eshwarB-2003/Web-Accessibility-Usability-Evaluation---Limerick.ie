@@ -71,4 +71,4 @@ Our team proposed three prioritized improvements:
 
 ## Project Documentation
 
-[View the full accessibility evaluation report](CS4826%20-%20CS5705%20-%20HCI%20WCAG%20Heuristics.pdf)
+[View the full accessibility evaluation report attached with this repository])
